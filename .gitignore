@@ -1,0 +1,7 @@
+.DS_Store
+.vscode/*.log
+build/
+cmake-build-*/
+music_player
+playlist_tests
+*.dSYM/
